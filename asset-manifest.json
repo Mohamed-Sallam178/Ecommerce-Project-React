@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Mohamed-Sallam178/Ecommerce-Project-React/static/css/main.1c6cc986.css",
+    "main.js": "/Mohamed-Sallam178/Ecommerce-Project-React/static/js/main.4917dba8.js",
+    "static/js/453.5772231e.chunk.js": "/Mohamed-Sallam178/Ecommerce-Project-React/static/js/453.5772231e.chunk.js",
+    "static/media/image3.jpg": "/Mohamed-Sallam178/Ecommerce-Project-React/static/media/image3.1c389f6a846cce5588a1.jpg",
+    "index.html": "/Mohamed-Sallam178/Ecommerce-Project-React/index.html",
+    "main.1c6cc986.css.map": "/Mohamed-Sallam178/Ecommerce-Project-React/static/css/main.1c6cc986.css.map",
+    "main.4917dba8.js.map": "/Mohamed-Sallam178/Ecommerce-Project-React/static/js/main.4917dba8.js.map",
+    "453.5772231e.chunk.js.map": "/Mohamed-Sallam178/Ecommerce-Project-React/static/js/453.5772231e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1c6cc986.css",
+    "static/js/main.4917dba8.js"
+  ]
+}
